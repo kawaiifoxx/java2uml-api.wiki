@@ -2,7 +2,7 @@
 org.java2uml.java2umlapi.parsedComponent and org.java2uml.java2umlapi.parser contains core functionality of the project.
 
 ## org.java2uml.java2umlapi.parser
-org.java2uml.java2umlapi.parser package only contains one abstract class called Parse which provides essential methods for parsing java projects.
+org.java2uml.java2umlapi.parser package only contains one abstract class called Parser which provides essential methods for parsing java projects.
 This class is actually a facade for [Javaparser library](https://github.com/javaparser/javaparser), javaparser is really nice library for parsing java projects.
 
 ## org.java2uml.java2umlapi.parsedComponent
